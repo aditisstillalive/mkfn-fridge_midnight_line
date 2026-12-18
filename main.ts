@@ -7,7 +7,7 @@ import { join } from "node:path";
 
 // Shortlist, best first. The judge sees only the written sentence.
 const SHORTLIST: readonly string[] = [
-  "At midnight I eat cheese standing at the open fridge, because a chair would make it premeditated.",
+  "At midnight I eat cheese standing at the open fridge; a chair would make it premeditated.",
   "At midnight I open the fridge an inch at a time, because the jars in the door are snitches.",
   "At midnight I open the fridge and tell the cheese I'm just browsing.",
 ];
